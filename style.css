@@ -1,0 +1,55 @@
+
+body { margin: 0; font-family: Arial, sans-serif; }
+.hero { text-align: center; position: relative; }
+.bg { width: 100%; position: absolute; top: 0; left: 0; z-index: -1; }
+.title { margin-top: 120px; font-size: 48px; font-weight: 900; color: white; }
+
+.order-btn {
+  margin-top: 40px;
+  background: #FFC93C;
+  border: none;
+  padding: 18px 40px;
+  font-size: 22px;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.order-btn .shine {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.35);
+  transform: skewX(-20deg);
+  animation: shineMove 3s linear infinite;
+}
+
+@keyframes shineMove {
+  0% { left: -100%; }
+  100% { left: 150%; }
+}
+
+.fade-loop {
+  margin: 30px auto;
+  width: 80%;
+  background: #ddd;
+  padding: 20px;
+  border-radius: 10px;
+  animation: fadeInOut 5s ease-in-out infinite;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.call {
+  display: block;
+  margin-top: 30px;
+  font-size: 18px;
+  text-decoration: none;
+  color: #4A1D8C;
+}
